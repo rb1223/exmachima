@@ -1,0 +1,263 @@
+#EXTM3U
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://anmax.cl/logos/atlas.png",90. ATLAS HD
+http://45.235.37.227/atlas/index.m3u8
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://anmax.cl/logos/natgeohd.png",88. NAT GEO HD
+http://45.235.37.228/natgeohd/index.m3u8
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://anmax.cl/logos/history2hd.png",87. HISTORY 2 HD
+http://45.235.37.228/history2hd/index.m3u8
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://anmax.cl/logos/historyhd.png",86. HISTORY HD
+http://45.235.37.227/historyhd/index.m3u8
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://anmax.cl/logos/animalplanethd.png",85. ANIMAL PLANET HD
+http://45.235.37.227/animalplanethd/index.m3u8
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://anmax.cl/logos/discoverytheater.png",84. DISCOVERY THEATER
+http://45.235.37.227/discoverytheaterhd/index.m3u8
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://anmax.cl/logos/discovery.png",83. DISCOVERY HD
+http://45.235.37.226/discoveryhd/index.m3u8
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://anmax.cl/logos/hh.png",82. H&H HD
+http://45.235.37.226/hhhd/index.m3u8
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://anmax.cl/logos/id.png",81. ID HD
+http://45.235.37.226/idhd/index.m3u8
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://anmax.cl/logos/elgourmet.png",70. EL GOURMET HD
+http://45.235.37.226/elgourmethd/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/vibranovelas.png",61. VIBRA NOVELAS
+http://45.235.37.227/vibranovelas/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/rcnnovelas.png",59. RCN NOVELAS HD
+http://45.235.37.227/rcnnovelas/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/lasestrellas.png",56. LAS ESTRELLAS
+http://45.235.37.227/lasestrellashd/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/telemundo.png",54. TELEMUNDO
+http://45.235.37.228/telemundosd/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/rectv.png",53. RECTV
+http://45.235.37.228/rectv/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/13c.png",52. 13C
+http://45.235.37.228/13c/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/pasiones.png",51. PASIONES HD
+http://45.235.37.226/pasioneshd/index.m3u8
+#EXTINF:-1 group-title="NOTICIAS" tvg-logo="https://anmax.cl/logos/ntn24.png",40. NTN 24 HD
+http://45.235.37.227/ntn24/playlist.m3u8
+#EXTINF:-1 group-title="NOTICIAS" tvg-logo="https://anmax.cl/logos/24horas.png",39. 24 HORAS HD
+http://45.235.37.228/24horashd/playlist.m3u8
+#EXTINF:-1 group-title="NOTICIAS" tvg-logo="https://anmax.cl/logos/cnnchile.png",38. CNN CHILE HD
+http://45.235.37.227/cnnchilehd/playlist.m3u8
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://anmax.cl/logos/canal13hd.png",36. CANAL 13 HD
+http://45.235.37.227/canal13hd/playlist.m3u8
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://anmax.cl/logos/chvhd.png",35. CHV HD
+http://45.235.37.227/chvhd/playlist.m3u8
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://anmax.cl/logos/megahd.png",34. MEGA HD
+http://45.235.37.227/megahd/playlist.m3u8
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://anmax.cl/logos/tvnhd.png",33. TVN HD
+http://45.235.37.227/tvnhd/playlist.m3u8
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://anmax.cl/logos/lared.png",32. LA RED HD
+http://45.235.37.227/laredhd/playlist.m3u8
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://anmax.cl/logos/tv+.png",31. TV+
+http://45.235.37.228/tvmashd/playlist.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/dreamworks.png",29. DREAMWORKS
+http://45.235.37.227/dreamworks/playlist.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/zkids.png",28. ZKIDS
+http://45.235.37.228/zkids/playlist.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/moni%20tv.jpg",27. MONI TV
+http://45.235.37.227/monitv/playlist.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/etc.png",26. ETC TV
+http://45.235.37.227/etctv/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/vibra%20retrox.png",248. VIBRA RETROX
+http://45.235.37.227/vibraretrox/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/vibra%20movie.png",247. VIBRA CINEMA
+http://45.235.37.227/vibracinema/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/vibraterror.png",246. VIBRA TERROR
+http://45.235.37.227/vibraterror/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/vibra%20family.png",245. VIBRA FAMILY
+http://45.235.37.227/vibrafamily/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/bombitv.png",244. BOMBI TV
+http://45.235.37.227/bombitv/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/west.png",243. WEST
+http://45.235.37.227/west/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/depeliculas.png",242. DE PELICULAS PLUS
+http://45.235.37.227/depeliculasplus/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/golden.png",241. GOLDEN PREMIER
+http://45.235.37.227/goldenpremier/index.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/tooncast.png",24. TOONCAST
+http://45.235.37.228/tooncast/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/avirewind.png",239. AVI REWIND
+http://45.235.37.228/avirewind/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/avi.png",238. AVI
+http://45.235.37.228/avi/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/mxfamily.png",237. +CINE FAMILY
+http://45.235.37.227/mascinefamily/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/classicmas.jpg",236. +CINE CLASSIC
+http://45.235.37.227/mascineclassic/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/terrortv.png",235. TERROR TV
+http://45.235.37.227/terrortv/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/classicmas.png",234. +CINE
+http://45.235.37.227/mascine/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/distritocomedia.png",233. DISTRITO COMEDIA
+http://45.235.37.227/distritocomediahd/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/goldenedge.png",232. GOLDEN EDGE HD
+http://45.235.37.226/goldenedgehd/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/amcok.png",231. AMC HD
+http://45.235.37.226/amchd/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/star.png",230. STAR HD
+http://45.235.37.226/starhd/index.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/nickjr.png",23. NICK JR
+http://45.235.37.228/nickjrsd/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/a3series.png",228. A3 SERIES
+http://45.235.37.226/a3series/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/a3cine.png",227. A3 CINE
+http://45.235.37.226/a3cine/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/cinelatino.png",226. CINELATINO
+http://45.235.37.226/cinelatino/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/multipremier.png",225. MULTIPREMIER
+http://45.235.37.226/multipremier/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/mchd.png",224. MC HD
+http://45.235.37.226/mchd/index.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/babytv.png",22. BABYTV
+http://45.235.37.228/babytv/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/cinehispano.png",219. CINE HISPANO HD
+http://45.235.37.228/cinehispano/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/cinefamiliar.png",218. CINE FAMILIAR HD
+http://45.235.37.227/cinefamiliar/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/cinepremium.png",217. CINE PREMIUM HD
+http://45.235.37.227/cinepremium/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/dhe.png",216. DHE HD
+http://45.235.37.227/dhehd/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/golden.png",215. GOLDEN HD
+http://45.235.37.227/goldenhd/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/depeliculas.png",214. DE PELICULAS
+http://45.235.37.227/depeliculashd/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/tntnovelas.png",212. TNT NOVELAS
+http://45.235.37.227:80/tbs/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/tcm.png",211. TCM
+http://45.235.37.226/tcm/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/studiouniversal.png",210. STUDIO UNIVERSAL HD
+http://45.235.37.227/studiouniversalhd/index.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/cartoonito.png",21. CARTOONITO
+http://45.235.37.227:80/cartoonito/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/fmhrewind.png",209. FMH REWIND HD
+http://45.235.37.228/fmhrewind/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/fmhfamily.png",208. FMH FAMILY HD
+http://45.235.37.228:80/fmhfamily/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/fmhmovies.png",207. FMH MOVIE HD
+http://45.235.37.228/fmhmovie/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/fxhd.png",206. FX HD
+http://45.235.37.228/fxhd/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/cinecanalhd.png",205. CINECANAL HD
+http://45.235.37.228/cinecanalhd/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/hbo2.png",204. HBO 2
+http://45.235.37.226/hbo2/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/cinemaxhd.png",203. CINEMAX HD
+http://45.235.37.227/cinemaxhd/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/tnthd.png",202. TNT HD
+http://45.235.37.228/tnthd/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/spacehd.png",201. SPACE HD
+http://45.235.37.228/spacehd/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/tntserieshd.png",200. TNT SERIES HD
+http://45.235.37.228/tntserieshd/playlist.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/disneyjr.png",20. DISNEY JR
+http://45.235.37.228/disneyjrsd/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/universalhd.png",199. UNIVERSAL HD
+http://45.235.37.228/universalhd/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/aehd.png",198. A&E HD
+http://45.235.37.228/aehd/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/axnhd.png",197. AXN HD
+http://45.235.37.228/axnhd/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/warnerhd.png",196. WARNER HD
+http://45.235.37.228/warnerhd/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/sonyhd.png",195. SONY HD
+http://45.235.37.228/sonyhd/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES" tvg-logo="https://anmax.cl/logos/anmaxmovies.png",194. ANMAX MOVIE HD
+http://45.235.37.228/anmaxmoviehd/playlist.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/nickhd.png",19. NICK HD
+http://45.235.37.226/nickhd/index.m3u8
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://anmax.cl/logos/tntsports3.png",180. TNT SPORTS 3
+http://45.235.37.227/tntsports3/index.m3u8
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://anmax.cl/logos/tntsportshd.png",178. TNT SPORTS HD
+http://45.235.37.228/tntsportshd/index.m3u8
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://anmax.cl/logos/espn6.png",177. ESPN 6 HD
+http://45.235.37.227/foxsports3hd/index.m3u8
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://anmax.cl/logos/espn3hd.png",173. ESPN 3 HD
+http://45.235.37.226/espn3hd/playlist.m3u8
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://anmax.cl/logos/espn2hd.png",172. ESPN 2 HD
+http://45.235.37.226/espn2hd/playlist.m3u8
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://anmax.cl/logos/espnhd.png",171. ESPN HD
+http://45.235.37.228/espnhd/playlist.m3u8
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://anmax.cl/logos/teletrakhd.png",170. TELETRAK HD
+http://45.235.37.228/teletrakhd/playlist.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/canalinfantil.png",17. CANAL INFANTIL HD
+http://45.235.37.228/canalinfantilhd/index.m3u8
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://anmax.cl/logos/reddefe.png",160. RED DE FE
+http://45.235.37.226/reddefe/index.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/anmaxkidshd.png",16. ANMAX KIDS HD
+http://45.235.37.226/anmaxkids/index.m3u8
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://anmax.cl/logos/graciatv.png",159. GRACIA TV
+http://45.235.37.226/graciatv/index.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/fmhkids.png",15. FMH KIDS HD
+http://45.235.37.228/fmhkids/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/bitme.png",147. BITME HD
+http://45.235.37.227/bitmehd/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/energeekradio.png",145. ENERGEEK RADIO
+http://45.235.37.228/energeekradio/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/energeekretro.png",144. ANI RETRO
+http://45.235.37.227/aniretro/index.m3u8
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://anmax.cl/logos/holatvok.png",143. HOLA TV
+http://45.235.37.226/holatv/index.m3u8
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://anmax.cl/logos/antena3.png",142. ANTENA 3
+http://45.235.37.226/antena3/index.m3u8
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://anmax.cl/logos/nuestratele.png",141. NUESTRA TELE HD
+http://45.235.37.227/nuestratele/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/energeekfan.png",140. ENERGEEK FANPOP
+http://45.235.37.227/energeekfanpop/index.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/discoverykids.png",14. DISCOVERY KIDS HD
+http://45.235.37.226/discoverykidshd/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/energeek.png",139. ENERGEEK
+http://45.235.37.227/energeek/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/sunchannel.png",135. SUN CHANNEL HD
+http://45.235.37.228/sunchannelhd/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/autonomatv.png",134. AUTONOMA TV
+http://45.235.37.228/autonomatv/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/adultswinhd.png",133. ADULT SWIM
+http://45.235.37.228/trutvhd/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/discoveryturbo.png",132. DISCOVERY TURBO
+http://45.235.37.228/discoveryturbosd/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/tlcok.png",131. TLC
+http://45.235.37.228/tlcsd/index.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/disneyhd.png",13. DISNEY HD
+http://45.235.37.226/disneyhd/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/ruidostv.png",124. RUIDOS TV
+http://45.235.37.227/ruidostv/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/ninatv.png",123. NINA TV
+http://45.235.37.228/ninatv/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/exatv.png",122. EXA TV
+http://45.235.37.226/exatv/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/vibramusic.png",121. VIBRA MUSIC
+http://45.235.37.227/vibramusic/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/telehitmusica.png",120. TELEHIT MUSICA HD
+http://45.235.37.227/telehitmusicahd/index.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/cartoonnetworkhd.png",12. CARTOON NETWORK HD
+http://45.235.37.226/cartoonnetworkhd/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/telehit.png",119. TELEHIT HD
+http://45.235.37.227/telehithd/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/thkaraoke.png",118. TH KARAOKE
+http://45.235.37.228/thkaraoke/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/retromix.png",117. RETRO MIX
+http://45.235.37.227/retromix/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/thtropical.png",116. TH TROPICAL
+http://45.235.37.227/tropical/index.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/vibrakids.png",11. VIBRA JUNIOR
+http://45.235.37.227/vibrakids/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/thretro.png",107. TH RETRO
+http://45.235.37.227/retro/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/mimusicaromantica.png",106. MI MUSICA ROMANTICA
+http://45.235.37.227/mimusicaromantica/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/mimusicasalsa.png",105. MI MUSICA SALSA
+http://45.235.37.227/mimusicasalsa/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/mimusicaingles.png",104. MI MUSICA INGLES
+http://45.235.37.227/mimusicaingles/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/mimusicareggaeton.png",103. MIMUSICA REGGAETON
+http://45.235.37.227/mimusicareggaeton/index.m3u8
+#EXTINF:-1 group-title="MÚSICA" tvg-logo="https://anmax.cl/logos/mtv.png",102. MTV
+http://45.235.37.228/mtvsd/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/zonalatina.png",101. ZONA LATINA
+http://45.235.37.228/zonalatinasd/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://anmax.cl/logos/viax.png",100. VIA X
+http://45.235.37.228/viaxsd/index.m3u8
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://anmax.cl/logos/epic%20toon.png",10. EPICTOON
+http://45.235.37.227/epictoon/index.m3u8
